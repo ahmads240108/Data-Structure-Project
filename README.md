@@ -264,7 +264,6 @@ sample_history/            # example history.bin / history.txt
 - [ ] Light theme toggle
 - [ ] Unit tests for `Calculator` and `HistoryFile`
 
-
-Made with ❤️ and C++ · Data Structures project
+ C++ · Data Structures project
 
 </div>
